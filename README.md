@@ -1,4 +1,4 @@
-### Hi, Esa here(Sorelabs)
+# Hi, Esa here(Sorelabs)
 
 Build micro-tools, dan sistem backend serverless in Cloudflare Ecosystem.
 
@@ -27,9 +27,9 @@ Build micro-tools, dan sistem backend serverless in Cloudflare Ecosystem.
 
 ---
 
-#### GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=k0k41n4&show_icons=true&theme=dark&hide_border=true&bg_color=000000)
+#### GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=k0k41n4&theme=dark&hide_border=true&background=000000)
 
 ---
 
-[![Website](https://img.shields.io/badge/Web-sorelabs.com-white?style=flat-square)](https://sorelabs.com)
+[![Website](https://img.shields.io/badge/Web-sorelabs.com-white?style=flat-square)](https://esa.sorelabs.com)
