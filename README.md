@@ -1,6 +1,6 @@
 <!-- HEADER BANNER ANIME/PASTEL PINK -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Esa%20(Sorelabs)&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Building%20Micro-Tools%20%26%20Edge%20APIs%20on%20Cloudflare%20%E2%9C%A8&descAlignY=58&descSize=16" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,100:c71585&height=200&section=header&text=Esa%20(Sorelabs)&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Building%20Micro-Tools%20%26%20Edge%20APIs%20on%20Cloudflare&descAlignY=58&descSize=16" alt="Header" />
 </p>
 
 <!-- TYPING TEXT ANIMATION -->
@@ -10,10 +10,7 @@
   </a>
 </p>
 
-<!-- ANIME GIF (bisa diganti URL gif anime favoritmu) -->
-<p align="center">
-  <img src="https://media.tenor.com/Z6gM9bC2gR0AAAAC/anime-coding.gif" width="320" alt="Anime Coding" />
-</p>
+<!-- ANIME GIF (Paling aman: upload GIF kamu sendiri ke repo profil lalu panggil ./namafile.gif) -->
 
 ---
 
@@ -57,5 +54,5 @@
 
 <!-- FOOTER WAVE -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,100:c71585&height=100&section=footer" alt="Footer" />
 </p>
