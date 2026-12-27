@@ -1,37 +1,35 @@
 <!-- LEVEL 1: HERO / PALING BESAR -->
-<div align="center">
-
 <p align="center">
   <a href="https://www.sorelabs.com">
-    <img src="./sorelabs-logo.svg" width="240" alt="Sorelabs Logo" />
+    <img src="./sorelabs-logo.svg" width="225" alt="Sorelabs Logo" />
   </a>
 </p>
 
-### Esa (Sorelabs)
+<h3 align="center">Esa (Sorelabs)</h3>
 
-<a href="https://www.sorelabs.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF69B4&center=true&vCenter=true&width=480&lines=Building+Micro-Tools+%26+Edge+APIs;Serverless+Backend+on+Cloudflare;Astro+%E2%80%A2+Hono+%E2%80%A2+TypeScript" alt="Typing SVG" />
-</a>
+<p align="center">
+  <a href="https://www.sorelabs.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF69B4&center=true&vCenter=true&width=480&lines=Building+Micro-Tools+%26+Edge+APIs;Serverless+Backend+on+Cloudflare;Astro+%E2%80%A2+Hono+%E2%80%A2+TypeScript" alt="Typing SVG" />
+  </a>
+</p>
 
-*Membangun web app ringan, micro-tools, dan sistem backend serverless di ekosistem Cloudflare.*
-
-</div>
+<p align="center">
+  <em>Membangun web app ringan, micro-tools, dan sistem backend serverless di ekosistem Cloudflare.</em>
+</p>
 
 <br/>
 
 <!-- LEVEL 2: TECH STACK (SEDANG) -->
-<div align="center">
+<h3 align="center">Tech Stack</h3>
 
-### Tech Stack
-
-![Astro](https://img.shields.io/badge/Astro-FF69B4?style=for-the-badge&logo=astro&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-FF1493?style=for-the-badge&logo=hono&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-DB7093?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-FF85C0?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F783AC?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Python](https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Astro-FF69B4?style=for-the-badge&logo=astro&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hono-FF1493?style=for-the-badge&logo=hono&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-DB7093?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-FF85C0?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F783AC?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
 <br/>
 
@@ -53,19 +51,17 @@
 ---
 
 <!-- LEVEL 4: GITHUB STREAK -->
-<div align="center">
+<h4 align="center">GitHub Streak</h4>
 
-#### GitHub Streak
-
-<img src="https://streak-stats.demolab.com?user=k0k41n4&theme=dark&hide_border=true&background=0D1117&ring=FF69B4&fire=FF1493&currStreakLabel=FF69B4&sideLabels=FFB6C1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=DB7093" alt="GitHub Streak" />
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=k0k41n4&theme=dark&hide_border=true&background=0D1117&ring=FF69B4&fire=FF1493&currStreakLabel=FF69B4&sideLabels=FFB6C1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=DB7093" alt="GitHub Streak" />
+</p>
 
 <br/>
 
 <!-- LEVEL 5: FOOTER / PALING KECIL -->
-<div align="center">
-
-[![Website](https://img.shields.io/badge/Website-esa.sorelabs.com-FF69B4?style=flat-square&logo=googlechrome&logoColor=white)](https://esa.sorelabs.com)
-
-</div>
+<p align="center">
+  <a href="https://esa.sorelabs.com">
+    <img src="https://img.shields.io/badge/Website-esa.sorelabs.com-FF69B4?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
