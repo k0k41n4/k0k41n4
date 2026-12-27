@@ -1,6 +1,6 @@
-### Halo, gue Esa (Sorelabs)
+### Hi, Esa here(Sorelabs)
 
-Membangun web app ringan, micro-tools, dan sistem backend serverless di ekosistem Cloudflare.
+Build micro-tools, dan sistem backend serverless in Cloudflare Ecosystem.
 
 ---
 
@@ -15,14 +15,20 @@ Membangun web app ringan, micro-tools, dan sistem backend serverless di ekosiste
 ---
 
 #### Featured Projects
-- **[Sorelabs](https://sorelabs.com)** — Digital studio & AI micro-tools ecosystem.
-- **[ContourBali](https://contourbali.com)** — Bali private transport & MICE logistics.
-- **[Oxcy Academic](https://oxcyacademic.pages.dev)** — Quantitative data analysis & research support.
+- **[Sorelabs](https://www.sorelabs.com)** — Digital studio & AI micro-tools ecosystem.
+- **[Oracle by Sorelabs](https://oracle.sorelabs.com)** — AI tarot reader web app with QRIS & Gemini API.
+- **[Wanbe](https://wanbe.sorelabs.com)** — Text-to-carousel & Pinterest pin generator.
+- **[Esapick](https://www.esapick.com)** — Interactive B2B lead-capture & conversion funnel SaaS.
+- **[ContourBali](https://contourbali.pages.dev)** — Bali private transport, car charter & MICE logistics.
+- **[JR House](https://jrhouse.pages.dev)** — Direct-booking site for 24-room Bali rental & guesthouse property.
+- **[Oxcy Academic](https://oxcyacademic.pages.dev)** — Quantitative data analysis & academic research consulting.
+- **[Bedulu](https://bedulu.my.id)** — Interactive tourism landing page for Desa Wisata Bedulu.
+- **[Stupopa](https://stupopa.my.id)** — Motion graphic animation studio website.
 
 ---
 
 #### GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GANTI_USERNAME_LU&show_icons=true&theme=dark&hide_border=true&bg_color=000000)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=k0k41n4&show_icons=true&theme=dark&hide_border=true&bg_color=000000)
 
 ---
 
