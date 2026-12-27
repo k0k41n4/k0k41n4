@@ -1,32 +1,39 @@
-<!-- HEADER BANNER ANIME/PASTEL PINK -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,100:c71585&height=200&section=header&text=Esa%20(Sorelabs)&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Building%20Micro-Tools%20%26%20Edge%20APIs%20on%20Cloudflare&descAlignY=58&descSize=16" alt="Header" />
-</p>
+<!-- LEVEL 1: HERO / PALING BESAR -->
+<div align="center">
 
-<!-- TYPING TEXT ANIMATION -->
-<p align="center">
-  <a href="https://www.sorelabs.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Hi%2C+Esa+here+(Sorelabs)+%F0%9F%8C%B8;Serverless+Backend+%26+Micro-Tools;Powered+by+Cloudflare+Ecosystem+%E2%9A%A1" alt="Typing SVG" />
-  </a>
-</p>
+# Esa (Sorelabs)
 
-<!-- ANIME GIF (Paling aman: upload GIF kamu sendiri ke repo profil lalu panggil ./namafile.gif) -->
+<a href="https://www.sorelabs.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF69B4&center=true&vCenter=true&width=480&lines=Building+Micro-Tools+%26+Edge+APIs;Serverless+Backend+on+Cloudflare;Astro+%E2%80%A2+Hono+%E2%80%A2+TypeScript" alt="Typing SVG" />
+</a>
+
+*Membangun web app ringan, micro-tools, dan sistem backend serverless di ekosistem Cloudflare.*
+
+</div>
+
+<br/>
+
+<!-- LEVEL 2: TECH STACK (SEDANG) -->
+<div align="center">
+
+### Tech Stack
+
+![Astro](https://img.shields.io/badge/Astro-FF69B4?style=for-the-badge&logo=astro&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-FF1493?style=for-the-badge&logo=hono&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-DB7093?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-FF85C0?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F783AC?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Python](https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+<br/>
 
 ---
 
-### 🌸 Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Astro-FF69B4?style=for-the-badge&logo=astro&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hono-FF1493?style=for-the-badge&logo=hono&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-DB7093?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-FF85C0?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F783AC?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+<!-- LEVEL 3: FEATURED PROJECTS -->
+### Featured Projects
 
----
-
-### ✨ Featured Projects
 - **[Sorelabs](https://www.sorelabs.com)** — Digital studio & AI micro-tools ecosystem.
 - **[Oracle by Sorelabs](https://oracle.sorelabs.com)** — AI tarot reader web app with QRIS & Gemini API.
 - **[Wanbe](https://wanbe.sorelabs.com)** — Text-to-carousel & Pinterest pin generator.
@@ -39,20 +46,20 @@
 
 ---
 
-### 💖 GitHub Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=k0k41n4&theme=dark&hide_border=true&background=0D1117&ring=FF69B4&fire=FF1493&currStreakLabel=FF69B4&sideLabels=FFB6C1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=DB7093" alt="GitHub Streak" />
-</p>
+<!-- LEVEL 4: GITHUB STREAK -->
+<div align="center">
 
----
+#### GitHub Streak
 
-<p align="center">
-  <a href="https://esa.sorelabs.com">
-    <img src="https://img.shields.io/badge/Website-sorelabs.com-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+<img src="https://streak-stats.demolab.com?user=k0k41n4&theme=dark&hide_border=true&background=0D1117&ring=FF69B4&fire=FF1493&currStreakLabel=FF69B4&sideLabels=FFB6C1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=DB7093" alt="GitHub Streak" />
 
-<!-- FOOTER WAVE -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff69b4,100:c71585&height=100&section=footer" alt="Footer" />
-</p>
+</div>
+
+<br/>
+
+<!-- LEVEL 5: FOOTER / PALING KECIL -->
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-esa.sorelabs.com-FF69B4?style=flat-square&logo=googlechrome&logoColor=white)](https://esa.sorelabs.com)
+
+</div>
